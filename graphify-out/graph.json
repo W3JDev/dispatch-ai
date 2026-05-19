@@ -1,0 +1,3468 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "webhooks.py",
+      "file_type": "code",
+      "source_file": "webhooks.py",
+      "source_location": "L1",
+      "id": "webhooks_py",
+      "community": 3,
+      "norm_label": "webhooks.py"
+    },
+    {
+      "label": "verify_telnyx_signature()",
+      "file_type": "code",
+      "source_file": "webhooks.py",
+      "source_location": "L41",
+      "id": "dispatch_ai_webhooks_verify_telnyx_signature",
+      "community": 3,
+      "norm_label": "verify_telnyx_signature()"
+    },
+    {
+      "label": "handle_webhook()",
+      "file_type": "code",
+      "source_file": "webhooks.py",
+      "source_location": "L85",
+      "id": "dispatch_ai_webhooks_handle_webhook",
+      "community": 3,
+      "norm_label": "handle_webhook()"
+    },
+    {
+      "label": "_handle_call_initiated()",
+      "file_type": "code",
+      "source_file": "webhooks.py",
+      "source_location": "L146",
+      "id": "dispatch_ai_webhooks_handle_call_initiated",
+      "community": 3,
+      "norm_label": "_handle_call_initiated()"
+    },
+    {
+      "label": "_handle_call_answered()",
+      "file_type": "code",
+      "source_file": "webhooks.py",
+      "source_location": "L169",
+      "id": "dispatch_ai_webhooks_handle_call_answered",
+      "community": 1,
+      "norm_label": "_handle_call_answered()"
+    },
+    {
+      "label": "_handle_gather_ended()",
+      "file_type": "code",
+      "source_file": "webhooks.py",
+      "source_location": "L219",
+      "id": "dispatch_ai_webhooks_handle_gather_ended",
+      "community": 2,
+      "norm_label": "_handle_gather_ended()"
+    },
+    {
+      "label": "_handle_call_hangup()",
+      "file_type": "code",
+      "source_file": "webhooks.py",
+      "source_location": "L281",
+      "id": "dispatch_ai_webhooks_handle_call_hangup",
+      "community": 3,
+      "norm_label": "_handle_call_hangup()"
+    },
+    {
+      "label": "_handle_transcription()",
+      "file_type": "code",
+      "source_file": "webhooks.py",
+      "source_location": "L303",
+      "id": "dispatch_ai_webhooks_handle_transcription",
+      "community": 3,
+      "norm_label": "_handle_transcription()"
+    },
+    {
+      "label": "_handle_recording_saved()",
+      "file_type": "code",
+      "source_file": "webhooks.py",
+      "source_location": "L317",
+      "id": "dispatch_ai_webhooks_handle_recording_saved",
+      "community": 3,
+      "norm_label": "_handle_recording_saved()"
+    },
+    {
+      "label": "_handle_message_received()",
+      "file_type": "code",
+      "source_file": "webhooks.py",
+      "source_location": "L335",
+      "id": "dispatch_ai_webhooks_handle_message_received",
+      "community": 3,
+      "norm_label": "_handle_message_received()"
+    },
+    {
+      "label": "_handle_message_finalized()",
+      "file_type": "code",
+      "source_file": "webhooks.py",
+      "source_location": "L350",
+      "id": "dispatch_ai_webhooks_handle_message_finalized",
+      "community": 3,
+      "norm_label": "_handle_message_finalized()"
+    },
+    {
+      "label": "webhooks.py \u2014 Telnyx webhook handler for DispatchAI  Handles all inbound Telnyx",
+      "file_type": "rationale",
+      "source_file": "webhooks.py",
+      "source_location": "L1",
+      "id": "dispatch_ai_webhooks_rationale_1",
+      "community": 3,
+      "norm_label": "webhooks.py \u2014 telnyx webhook handler for dispatchai  handles all inbound telnyx"
+    },
+    {
+      "label": "Verify Telnyx Ed25519 webhook signature.      Telnyx signs: timestamp + \"|\" + ra",
+      "file_type": "rationale",
+      "source_file": "webhooks.py",
+      "source_location": "L47",
+      "id": "dispatch_ai_webhooks_rationale_47",
+      "community": 3,
+      "norm_label": "verify telnyx ed25519 webhook signature.      telnyx signs: timestamp + \"|\" + ra"
+    },
+    {
+      "label": "Primary Telnyx webhook endpoint.      Verifies signature, parses event type, and",
+      "file_type": "rationale",
+      "source_file": "webhooks.py",
+      "source_location": "L91",
+      "id": "dispatch_ai_webhooks_rationale_91",
+      "community": 3,
+      "norm_label": "primary telnyx webhook endpoint.      verifies signature, parses event type, and"
+    },
+    {
+      "label": "call.initiated \u2014 Answer the incoming call immediately.",
+      "file_type": "rationale",
+      "source_file": "webhooks.py",
+      "source_location": "L147",
+      "id": "dispatch_ai_webhooks_rationale_147",
+      "community": 3,
+      "norm_label": "call.initiated \u2014 answer the incoming call immediately."
+    },
+    {
+      "label": "call.answered \u2014 Start AI assistant or gather flow.",
+      "file_type": "rationale",
+      "source_file": "webhooks.py",
+      "source_location": "L170",
+      "id": "dispatch_ai_webhooks_rationale_170",
+      "community": 1,
+      "norm_label": "call.answered \u2014 start ai assistant or gather flow."
+    },
+    {
+      "label": "call.gather.ended \u2014 Extract job data, triage, dispatch notifications.",
+      "file_type": "rationale",
+      "source_file": "webhooks.py",
+      "source_location": "L220",
+      "id": "dispatch_ai_webhooks_rationale_220",
+      "community": 2,
+      "norm_label": "call.gather.ended \u2014 extract job data, triage, dispatch notifications."
+    },
+    {
+      "label": "call.hangup \u2014 Log call summary; trigger post-call workflow if needed.",
+      "file_type": "rationale",
+      "source_file": "webhooks.py",
+      "source_location": "L282",
+      "id": "dispatch_ai_webhooks_rationale_282",
+      "community": 3,
+      "norm_label": "call.hangup \u2014 log call summary; trigger post-call workflow if needed."
+    },
+    {
+      "label": "call.transcription \u2014 Real-time transcription chunks.",
+      "file_type": "rationale",
+      "source_file": "webhooks.py",
+      "source_location": "L304",
+      "id": "dispatch_ai_webhooks_rationale_304",
+      "community": 3,
+      "norm_label": "call.transcription \u2014 real-time transcription chunks."
+    },
+    {
+      "label": "call.recording.saved \u2014 Recording URL is available.",
+      "file_type": "rationale",
+      "source_file": "webhooks.py",
+      "source_location": "L318",
+      "id": "dispatch_ai_webhooks_rationale_318",
+      "community": 3,
+      "norm_label": "call.recording.saved \u2014 recording url is available."
+    },
+    {
+      "label": "message.received \u2014 Inbound SMS received.",
+      "file_type": "rationale",
+      "source_file": "webhooks.py",
+      "source_location": "L336",
+      "id": "dispatch_ai_webhooks_rationale_336",
+      "community": 3,
+      "norm_label": "message.received \u2014 inbound sms received."
+    },
+    {
+      "label": "message.finalized \u2014 Outbound SMS delivery confirmed/failed.",
+      "file_type": "rationale",
+      "source_file": "webhooks.py",
+      "source_location": "L351",
+      "id": "dispatch_ai_webhooks_rationale_351",
+      "community": 3,
+      "norm_label": "message.finalized \u2014 outbound sms delivery confirmed/failed."
+    },
+    {
+      "label": "# TODO: Trigger post-call Hermes AI workflow (summarization, follow-up schedulin",
+      "file_type": "rationale",
+      "source_file": "webhooks.py",
+      "source_location": "L299",
+      "id": "dispatch_ai_webhooks_rationale_299",
+      "community": 3,
+      "norm_label": "# todo: trigger post-call hermes ai workflow (summarization, follow-up schedulin"
+    },
+    {
+      "label": "# TODO: Stream transcript to Hermes for real-time AI processing",
+      "file_type": "rationale",
+      "source_file": "webhooks.py",
+      "source_location": "L313",
+      "id": "dispatch_ai_webhooks_rationale_313",
+      "community": 3,
+      "norm_label": "# todo: stream transcript to hermes for real-time ai processing"
+    },
+    {
+      "label": "# TODO: Detect keywords (e.g. \"gas leak\", \"flooding\") for immediate escalation",
+      "file_type": "rationale",
+      "source_file": "webhooks.py",
+      "source_location": "L314",
+      "id": "dispatch_ai_webhooks_rationale_314",
+      "community": 3,
+      "norm_label": "# todo: detect keywords (e.g. \"gas leak\", \"flooding\") for immediate escalation"
+    },
+    {
+      "label": "# TODO: Trigger transcription job or store URL in Supabase",
+      "file_type": "rationale",
+      "source_file": "webhooks.py",
+      "source_location": "L332",
+      "id": "dispatch_ai_webhooks_rationale_332",
+      "community": 3,
+      "norm_label": "# todo: trigger transcription job or store url in supabase"
+    },
+    {
+      "label": "# TODO: Parse SMS commands (e.g. \"CONFIRM\", \"CANCEL\", \"EMERGENCY\")",
+      "file_type": "rationale",
+      "source_file": "webhooks.py",
+      "source_location": "L346",
+      "id": "dispatch_ai_webhooks_rationale_346",
+      "community": 3,
+      "norm_label": "# todo: parse sms commands (e.g. \"confirm\", \"cancel\", \"emergency\")"
+    },
+    {
+      "label": "# TODO: Route to Hermes for NLP response",
+      "file_type": "rationale",
+      "source_file": "webhooks.py",
+      "source_location": "L347",
+      "id": "dispatch_ai_webhooks_rationale_347",
+      "community": 3,
+      "norm_label": "# todo: route to hermes for nlp response"
+    },
+    {
+      "label": "main.py",
+      "file_type": "code",
+      "source_file": "main.py",
+      "source_location": "L1",
+      "id": "main_py",
+      "community": 1,
+      "norm_label": "main.py"
+    },
+    {
+      "label": "lifespan()",
+      "file_type": "code",
+      "source_file": "main.py",
+      "source_location": "L32",
+      "id": "dispatch_ai_main_lifespan",
+      "community": 1,
+      "norm_label": "lifespan()"
+    },
+    {
+      "label": "create_app()",
+      "file_type": "code",
+      "source_file": "main.py",
+      "source_location": "L75",
+      "id": "dispatch_ai_main_create_app",
+      "community": 1,
+      "norm_label": "create_app()"
+    },
+    {
+      "label": "health_check()",
+      "file_type": "code",
+      "source_file": "main.py",
+      "source_location": "L119",
+      "id": "dispatch_ai_main_health_check",
+      "community": 1,
+      "norm_label": "health_check()"
+    },
+    {
+      "label": "ProvisionNumberRequest",
+      "file_type": "code",
+      "source_file": "main.py",
+      "source_location": "L136",
+      "id": "dispatch_ai_main_provisionnumberrequest",
+      "community": 1,
+      "norm_label": "provisionnumberrequest"
+    },
+    {
+      "label": "BaseModel",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "basemodel",
+      "community": 1,
+      "norm_label": "basemodel"
+    },
+    {
+      "label": "ProvisionNumberResponse",
+      "file_type": "code",
+      "source_file": "main.py",
+      "source_location": "L142",
+      "id": "dispatch_ai_main_provisionnumberresponse",
+      "community": 1,
+      "norm_label": "provisionnumberresponse"
+    },
+    {
+      "label": "provision_number()",
+      "file_type": "code",
+      "source_file": "main.py",
+      "source_location": "L149",
+      "id": "dispatch_ai_main_provision_number",
+      "community": 1,
+      "norm_label": "provision_number()"
+    },
+    {
+      "label": "main.py \u2014 FastAPI application entry point for DispatchAI  Routes:     POST /webh",
+      "file_type": "rationale",
+      "source_file": "main.py",
+      "source_location": "L1",
+      "id": "dispatch_ai_main_rationale_1",
+      "community": 1,
+      "norm_label": "main.py \u2014 fastapi application entry point for dispatchai  routes:     post /webh"
+    },
+    {
+      "label": "Manage application lifecycle.      Startup:     - Configure logging     - Valida",
+      "file_type": "rationale",
+      "source_file": "main.py",
+      "source_location": "L33",
+      "id": "dispatch_ai_main_rationale_33",
+      "community": 1,
+      "norm_label": "manage application lifecycle.      startup:     - configure logging     - valida"
+    },
+    {
+      "label": "Liveness probe.      Returns 200 with service status. Used by Railway health che",
+      "file_type": "rationale",
+      "source_file": "main.py",
+      "source_location": "L120",
+      "id": "dispatch_ai_main_rationale_120",
+      "community": 1,
+      "norm_label": "liveness probe.      returns 200 with service status. used by railway health che"
+    },
+    {
+      "label": "Provision a new phone number for a business.      Searches Telnyx for available",
+      "file_type": "rationale",
+      "source_file": "main.py",
+      "source_location": "L150",
+      "id": "dispatch_ai_main_rationale_150",
+      "community": 1,
+      "norm_label": "provision a new phone number for a business.      searches telnyx for available"
+    },
+    {
+      "label": "telnyx_client.py",
+      "file_type": "code",
+      "source_file": "telnyx_client.py",
+      "source_location": "L1",
+      "id": "telnyx_client_py",
+      "community": 0,
+      "norm_label": "telnyx_client.py"
+    },
+    {
+      "label": "TelnyxClient",
+      "file_type": "code",
+      "source_file": "telnyx_client.py",
+      "source_location": "L21",
+      "id": "dispatch_ai_telnyx_client_telnyxclient",
+      "community": 0,
+      "norm_label": "telnyxclient"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "telnyx_client.py",
+      "source_location": "L30",
+      "id": "dispatch_ai_telnyx_client_telnyxclient_init",
+      "community": 1,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": "._get_headers()",
+      "file_type": "code",
+      "source_file": "telnyx_client.py",
+      "source_location": "L36",
+      "id": "dispatch_ai_telnyx_client_telnyxclient_get_headers",
+      "community": 0,
+      "norm_label": "._get_headers()"
+    },
+    {
+      "label": "._post()",
+      "file_type": "code",
+      "source_file": "telnyx_client.py",
+      "source_location": "L43",
+      "id": "dispatch_ai_telnyx_client_telnyxclient_post",
+      "community": 0,
+      "norm_label": "._post()"
+    },
+    {
+      "label": "._get()",
+      "file_type": "code",
+      "source_file": "telnyx_client.py",
+      "source_location": "L65",
+      "id": "dispatch_ai_telnyx_client_telnyxclient_get",
+      "community": 0,
+      "norm_label": "._get()"
+    },
+    {
+      "label": ".answer_call()",
+      "file_type": "code",
+      "source_file": "telnyx_client.py",
+      "source_location": "L90",
+      "id": "dispatch_ai_telnyx_client_telnyxclient_answer_call",
+      "community": 0,
+      "norm_label": ".answer_call()"
+    },
+    {
+      "label": ".start_ai_assistant()",
+      "file_type": "code",
+      "source_file": "telnyx_client.py",
+      "source_location": "L104",
+      "id": "dispatch_ai_telnyx_client_telnyxclient_start_ai_assistant",
+      "community": 0,
+      "norm_label": ".start_ai_assistant()"
+    },
+    {
+      "label": ".gather_using_ai()",
+      "file_type": "code",
+      "source_file": "telnyx_client.py",
+      "source_location": "L125",
+      "id": "dispatch_ai_telnyx_client_telnyxclient_gather_using_ai",
+      "community": 0,
+      "norm_label": ".gather_using_ai()"
+    },
+    {
+      "label": ".start_transcription()",
+      "file_type": "code",
+      "source_file": "telnyx_client.py",
+      "source_location": "L152",
+      "id": "dispatch_ai_telnyx_client_telnyxclient_start_transcription",
+      "community": 0,
+      "norm_label": ".start_transcription()"
+    },
+    {
+      "label": ".start_streaming()",
+      "file_type": "code",
+      "source_file": "telnyx_client.py",
+      "source_location": "L172",
+      "id": "dispatch_ai_telnyx_client_telnyxclient_start_streaming",
+      "community": 0,
+      "norm_label": ".start_streaming()"
+    },
+    {
+      "label": ".stop_streaming()",
+      "file_type": "code",
+      "source_file": "telnyx_client.py",
+      "source_location": "L194",
+      "id": "dispatch_ai_telnyx_client_telnyxclient_stop_streaming",
+      "community": 0,
+      "norm_label": ".stop_streaming()"
+    },
+    {
+      "label": ".hang_up()",
+      "file_type": "code",
+      "source_file": "telnyx_client.py",
+      "source_location": "L204",
+      "id": "dispatch_ai_telnyx_client_telnyxclient_hang_up",
+      "community": 0,
+      "norm_label": ".hang_up()"
+    },
+    {
+      "label": ".speak()",
+      "file_type": "code",
+      "source_file": "telnyx_client.py",
+      "source_location": "L214",
+      "id": "dispatch_ai_telnyx_client_telnyxclient_speak",
+      "community": 0,
+      "norm_label": ".speak()"
+    },
+    {
+      "label": ".gather_using_speak()",
+      "file_type": "code",
+      "source_file": "telnyx_client.py",
+      "source_location": "L237",
+      "id": "dispatch_ai_telnyx_client_telnyxclient_gather_using_speak",
+      "community": 0,
+      "norm_label": ".gather_using_speak()"
+    },
+    {
+      "label": ".start_recording()",
+      "file_type": "code",
+      "source_file": "telnyx_client.py",
+      "source_location": "L261",
+      "id": "dispatch_ai_telnyx_client_telnyxclient_start_recording",
+      "community": 0,
+      "norm_label": ".start_recording()"
+    },
+    {
+      "label": ".send_sms()",
+      "file_type": "code",
+      "source_file": "telnyx_client.py",
+      "source_location": "L284",
+      "id": "dispatch_ai_telnyx_client_telnyxclient_send_sms",
+      "community": 0,
+      "norm_label": ".send_sms()"
+    },
+    {
+      "label": ".search_available_numbers()",
+      "file_type": "code",
+      "source_file": "telnyx_client.py",
+      "source_location": "L312",
+      "id": "dispatch_ai_telnyx_client_telnyxclient_search_available_numbers",
+      "community": 0,
+      "norm_label": ".search_available_numbers()"
+    },
+    {
+      "label": ".provision_number()",
+      "file_type": "code",
+      "source_file": "telnyx_client.py",
+      "source_location": "L334",
+      "id": "dispatch_ai_telnyx_client_telnyxclient_provision_number",
+      "community": 0,
+      "norm_label": ".provision_number()"
+    },
+    {
+      "label": "telnyx_client.py \u2014 Async Telnyx API wrapper for DispatchAI  All methods use http",
+      "file_type": "rationale",
+      "source_file": "telnyx_client.py",
+      "source_location": "L1",
+      "id": "dispatch_ai_telnyx_client_rationale_1",
+      "community": 0,
+      "norm_label": "telnyx_client.py \u2014 async telnyx api wrapper for dispatchai  all methods use http"
+    },
+    {
+      "label": "Async HTTP client wrapper for the Telnyx v2 API.      Usage:         client = Te",
+      "file_type": "rationale",
+      "source_file": "telnyx_client.py",
+      "source_location": "L22",
+      "id": "dispatch_ai_telnyx_client_rationale_22",
+      "community": 0,
+      "norm_label": "async http client wrapper for the telnyx v2 api.      usage:         client = te"
+    },
+    {
+      "label": "Perform an async POST to the Telnyx API.         Returns the parsed JSON respons",
+      "file_type": "rationale",
+      "source_file": "telnyx_client.py",
+      "source_location": "L44",
+      "id": "dispatch_ai_telnyx_client_rationale_44",
+      "community": 0,
+      "norm_label": "perform an async post to the telnyx api.         returns the parsed json respons"
+    },
+    {
+      "label": "Perform an async GET to the Telnyx API.",
+      "file_type": "rationale",
+      "source_file": "telnyx_client.py",
+      "source_location": "L66",
+      "id": "dispatch_ai_telnyx_client_rationale_66",
+      "community": 0,
+      "norm_label": "perform an async get to the telnyx api."
+    },
+    {
+      "label": "Answer an inbound call.          POST /v2/calls/{call_control_id}/actions/answer",
+      "file_type": "rationale",
+      "source_file": "telnyx_client.py",
+      "source_location": "L91",
+      "id": "dispatch_ai_telnyx_client_rationale_91",
+      "community": 0,
+      "norm_label": "answer an inbound call.          post /v2/calls/{call_control_id}/actions/answer"
+    },
+    {
+      "label": "Start a Telnyx AI Assistant on an active call.          POST /v2/calls/{call_con",
+      "file_type": "rationale",
+      "source_file": "telnyx_client.py",
+      "source_location": "L110",
+      "id": "dispatch_ai_telnyx_client_rationale_110",
+      "community": 0,
+      "norm_label": "start a telnyx ai assistant on an active call.          post /v2/calls/{call_con"
+    },
+    {
+      "label": "Use AI-assisted gather to collect structured data from caller.          POST /v2",
+      "file_type": "rationale",
+      "source_file": "telnyx_client.py",
+      "source_location": "L133",
+      "id": "dispatch_ai_telnyx_client_rationale_133",
+      "community": 0,
+      "norm_label": "use ai-assisted gather to collect structured data from caller.          post /v2"
+    },
+    {
+      "label": "Start real-time transcription on an active call.          POST /v2/calls/{call_c",
+      "file_type": "rationale",
+      "source_file": "telnyx_client.py",
+      "source_location": "L158",
+      "id": "dispatch_ai_telnyx_client_rationale_158",
+      "community": 0,
+      "norm_label": "start real-time transcription on an active call.          post /v2/calls/{call_c"
+    },
+    {
+      "label": "Start audio streaming to a WebSocket endpoint.          POST /v2/calls/{call_con",
+      "file_type": "rationale",
+      "source_file": "telnyx_client.py",
+      "source_location": "L179",
+      "id": "dispatch_ai_telnyx_client_rationale_179",
+      "community": 0,
+      "norm_label": "start audio streaming to a websocket endpoint.          post /v2/calls/{call_con"
+    },
+    {
+      "label": "Stop audio streaming.          POST /v2/calls/{call_control_id}/actions/streamin",
+      "file_type": "rationale",
+      "source_file": "telnyx_client.py",
+      "source_location": "L195",
+      "id": "dispatch_ai_telnyx_client_rationale_195",
+      "community": 0,
+      "norm_label": "stop audio streaming.          post /v2/calls/{call_control_id}/actions/streamin"
+    },
+    {
+      "label": "Hang up an active call.          POST /v2/calls/{call_control_id}/actions/hangup",
+      "file_type": "rationale",
+      "source_file": "telnyx_client.py",
+      "source_location": "L205",
+      "id": "dispatch_ai_telnyx_client_rationale_205",
+      "community": 0,
+      "norm_label": "hang up an active call.          post /v2/calls/{call_control_id}/actions/hangup"
+    },
+    {
+      "label": "Speak text-to-speech on an active call.          POST /v2/calls/{call_control_id",
+      "file_type": "rationale",
+      "source_file": "telnyx_client.py",
+      "source_location": "L221",
+      "id": "dispatch_ai_telnyx_client_rationale_221",
+      "community": 0,
+      "norm_label": "speak text-to-speech on an active call.          post /v2/calls/{call_control_id"
+    },
+    {
+      "label": "Speak a prompt and collect DTMF digits.          POST /v2/calls/{call_control_id",
+      "file_type": "rationale",
+      "source_file": "telnyx_client.py",
+      "source_location": "L245",
+      "id": "dispatch_ai_telnyx_client_rationale_245",
+      "community": 0,
+      "norm_label": "speak a prompt and collect dtmf digits.          post /v2/calls/{call_control_id"
+    },
+    {
+      "label": "Start recording an active call.          POST /v2/calls/{call_control_id}/action",
+      "file_type": "rationale",
+      "source_file": "telnyx_client.py",
+      "source_location": "L267",
+      "id": "dispatch_ai_telnyx_client_rationale_267",
+      "community": 0,
+      "norm_label": "start recording an active call.          post /v2/calls/{call_control_id}/action"
+    },
+    {
+      "label": "Send an SMS message via Telnyx.          POST /v2/messages",
+      "file_type": "rationale",
+      "source_file": "telnyx_client.py",
+      "source_location": "L291",
+      "id": "dispatch_ai_telnyx_client_rationale_291",
+      "community": 0,
+      "norm_label": "send an sms message via telnyx.          post /v2/messages"
+    },
+    {
+      "label": "Search for available phone numbers.          GET /v2/available_phone_numbers",
+      "file_type": "rationale",
+      "source_file": "telnyx_client.py",
+      "source_location": "L318",
+      "id": "dispatch_ai_telnyx_client_rationale_318",
+      "community": 0,
+      "norm_label": "search for available phone numbers.          get /v2/available_phone_numbers"
+    },
+    {
+      "label": "Search for and provision a phone number in the given area code.          1. GET",
+      "file_type": "rationale",
+      "source_file": "telnyx_client.py",
+      "source_location": "L340",
+      "id": "dispatch_ai_telnyx_client_rationale_340",
+      "community": 0,
+      "norm_label": "search for and provision a phone number in the given area code.          1. get"
+    },
+    {
+      "label": "dispatch.py",
+      "file_type": "code",
+      "source_file": "dispatch.py",
+      "source_location": "L1",
+      "id": "dispatch_py",
+      "community": 2,
+      "norm_label": "dispatch.py"
+    },
+    {
+      "label": "JobData",
+      "file_type": "code",
+      "source_file": "dispatch.py",
+      "source_location": "L23",
+      "id": "dispatch_ai_dispatch_jobdata",
+      "community": 2,
+      "norm_label": "jobdata"
+    },
+    {
+      "label": ".short_summary()",
+      "file_type": "code",
+      "source_file": "dispatch.py",
+      "source_location": "L34",
+      "id": "dispatch_ai_dispatch_jobdata_short_summary",
+      "community": 2,
+      "norm_label": ".short_summary()"
+    },
+    {
+      "label": ".full_summary()",
+      "file_type": "code",
+      "source_file": "dispatch.py",
+      "source_location": "L41",
+      "id": "dispatch_ai_dispatch_jobdata_full_summary",
+      "community": 2,
+      "norm_label": ".full_summary()"
+    },
+    {
+      "label": "parse_job_data()",
+      "file_type": "code",
+      "source_file": "dispatch.py",
+      "source_location": "L82",
+      "id": "dispatch_ai_dispatch_parse_job_data",
+      "community": 2,
+      "norm_label": "parse_job_data()"
+    },
+    {
+      "label": "triage_urgency()",
+      "file_type": "code",
+      "source_file": "dispatch.py",
+      "source_location": "L138",
+      "id": "dispatch_ai_dispatch_triage_urgency",
+      "community": 2,
+      "norm_label": "triage_urgency()"
+    },
+    {
+      "label": "notify_owner()",
+      "file_type": "code",
+      "source_file": "dispatch.py",
+      "source_location": "L180",
+      "id": "dispatch_ai_dispatch_notify_owner",
+      "community": 2,
+      "norm_label": "notify_owner()"
+    },
+    {
+      "label": "send_tech_dispatch_sms()",
+      "file_type": "code",
+      "source_file": "dispatch.py",
+      "source_location": "L210",
+      "id": "dispatch_ai_dispatch_send_tech_dispatch_sms",
+      "community": 2,
+      "norm_label": "send_tech_dispatch_sms()"
+    },
+    {
+      "label": "create_job_ticket()",
+      "file_type": "code",
+      "source_file": "dispatch.py",
+      "source_location": "L249",
+      "id": "dispatch_ai_dispatch_create_job_ticket",
+      "community": 2,
+      "norm_label": "create_job_ticket()"
+    },
+    {
+      "label": "save_to_supabase()",
+      "file_type": "code",
+      "source_file": "dispatch.py",
+      "source_location": "L309",
+      "id": "dispatch_ai_dispatch_save_to_supabase",
+      "community": 2,
+      "norm_label": "save_to_supabase()"
+    },
+    {
+      "label": "after_hours_handler()",
+      "file_type": "code",
+      "source_file": "dispatch.py",
+      "source_location": "L363",
+      "id": "dispatch_ai_dispatch_after_hours_handler",
+      "community": 2,
+      "norm_label": "after_hours_handler()"
+    },
+    {
+      "label": "dispatch.py \u2014 Job parsing, triage, SMS dispatch, and Supabase persistence for Di",
+      "file_type": "rationale",
+      "source_file": "dispatch.py",
+      "source_location": "L1",
+      "id": "dispatch_ai_dispatch_rationale_1",
+      "community": 2,
+      "norm_label": "dispatch.py \u2014 job parsing, triage, sms dispatch, and supabase persistence for di"
+    },
+    {
+      "label": "Structured job/service request captured from caller.",
+      "file_type": "rationale",
+      "source_file": "dispatch.py",
+      "source_location": "L24",
+      "id": "dispatch_ai_dispatch_rationale_24",
+      "community": 2,
+      "norm_label": "structured job/service request captured from caller."
+    },
+    {
+      "label": "One-liner summary for SMS messages.",
+      "file_type": "rationale",
+      "source_file": "dispatch.py",
+      "source_location": "L35",
+      "id": "dispatch_ai_dispatch_rationale_35",
+      "community": 2,
+      "norm_label": "one-liner summary for sms messages."
+    },
+    {
+      "label": "Multi-line summary for owner notifications.",
+      "file_type": "rationale",
+      "source_file": "dispatch.py",
+      "source_location": "L42",
+      "id": "dispatch_ai_dispatch_rationale_42",
+      "community": 2,
+      "norm_label": "multi-line summary for owner notifications."
+    },
+    {
+      "label": "Convert a Telnyx call.gather.ended payload into a JobData instance.      The gat",
+      "file_type": "rationale",
+      "source_file": "dispatch.py",
+      "source_location": "L83",
+      "id": "dispatch_ai_dispatch_rationale_83",
+      "community": 2,
+      "norm_label": "convert a telnyx call.gather.ended payload into a jobdata instance.      the gat"
+    },
+    {
+      "label": "Classify the urgency of a job based on issue description and caller-stated urgen",
+      "file_type": "rationale",
+      "source_file": "dispatch.py",
+      "source_location": "L139",
+      "id": "dispatch_ai_dispatch_rationale_139",
+      "community": 2,
+      "norm_label": "classify the urgency of a job based on issue description and caller-stated urgen"
+    },
+    {
+      "label": "Send an SMS to the business owner with a full job summary.",
+      "file_type": "rationale",
+      "source_file": "dispatch.py",
+      "source_location": "L185",
+      "id": "dispatch_ai_dispatch_rationale_185",
+      "community": 2,
+      "norm_label": "send an sms to the business owner with a full job summary."
+    },
+    {
+      "label": "Send a dispatch SMS to the on-call technician.",
+      "file_type": "rationale",
+      "source_file": "dispatch.py",
+      "source_location": "L214",
+      "id": "dispatch_ai_dispatch_rationale_214",
+      "community": 2,
+      "norm_label": "send a dispatch sms to the on-call technician."
+    },
+    {
+      "label": "Create a job ticket in the external field service management platform.      Curr",
+      "file_type": "rationale",
+      "source_file": "dispatch.py",
+      "source_location": "L253",
+      "id": "dispatch_ai_dispatch_rationale_253",
+      "community": 2,
+      "norm_label": "create a job ticket in the external field service management platform.      curr"
+    },
+    {
+      "label": "Persist a call record to the Supabase `calls` table.      Schema expected:",
+      "file_type": "rationale",
+      "source_file": "dispatch.py",
+      "source_location": "L314",
+      "id": "dispatch_ai_dispatch_rationale_314",
+      "community": 2,
+      "norm_label": "persist a call record to the supabase `calls` table.      schema expected:"
+    },
+    {
+      "label": "Handle calls received outside business hours.      Flow:     1. Speak an after-h",
+      "file_type": "rationale",
+      "source_file": "dispatch.py",
+      "source_location": "L367",
+      "id": "dispatch_ai_dispatch_rationale_367",
+      "community": 2,
+      "norm_label": "handle calls received outside business hours.      flow:     1. speak an after-h"
+    },
+    {
+      "label": "# TODO: POST to ServiceTitan jobs API",
+      "file_type": "rationale",
+      "source_file": "dispatch.py",
+      "source_location": "L269",
+      "id": "dispatch_ai_dispatch_rationale_269",
+      "community": 2,
+      "norm_label": "# todo: post to servicetitan jobs api"
+    },
+    {
+      "label": "# TODO: POST to Jobber GraphQL API",
+      "file_type": "rationale",
+      "source_file": "dispatch.py",
+      "source_location": "L275",
+      "id": "dispatch_ai_dispatch_rationale_275",
+      "community": 2,
+      "norm_label": "# todo: post to jobber graphql api"
+    },
+    {
+      "label": "# TODO: POST to Housecall Pro API",
+      "file_type": "rationale",
+      "source_file": "dispatch.py",
+      "source_location": "L281",
+      "id": "dispatch_ai_dispatch_rationale_281",
+      "community": 2,
+      "norm_label": "# todo: post to housecall pro api"
+    },
+    {
+      "label": "config.py",
+      "file_type": "code",
+      "source_file": "config.py",
+      "source_location": "L1",
+      "id": "config_py",
+      "community": 1,
+      "norm_label": "config.py"
+    },
+    {
+      "label": "Settings",
+      "file_type": "code",
+      "source_file": "config.py",
+      "source_location": "L21",
+      "id": "dispatch_ai_config_settings",
+      "community": 1,
+      "norm_label": "settings"
+    },
+    {
+      "label": "BaseSettings",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "basesettings",
+      "community": 1,
+      "norm_label": "basesettings"
+    },
+    {
+      "label": "validate_log_level()",
+      "file_type": "code",
+      "source_file": "config.py",
+      "source_location": "L75",
+      "id": "dispatch_ai_config_validate_log_level",
+      "community": 1,
+      "norm_label": "validate_log_level()"
+    },
+    {
+      "label": "validate_environment()",
+      "file_type": "code",
+      "source_file": "config.py",
+      "source_location": "L84",
+      "id": "dispatch_ai_config_validate_environment",
+      "community": 1,
+      "norm_label": "validate_environment()"
+    },
+    {
+      "label": ".is_production()",
+      "file_type": "code",
+      "source_file": "config.py",
+      "source_location": "L91",
+      "id": "dispatch_ai_config_settings_is_production",
+      "community": 1,
+      "norm_label": ".is_production()"
+    },
+    {
+      "label": ".is_telnyx_configured()",
+      "file_type": "code",
+      "source_file": "config.py",
+      "source_location": "L94",
+      "id": "dispatch_ai_config_settings_is_telnyx_configured",
+      "community": 1,
+      "norm_label": ".is_telnyx_configured()"
+    },
+    {
+      "label": ".is_supabase_configured()",
+      "file_type": "code",
+      "source_file": "config.py",
+      "source_location": "L97",
+      "id": "dispatch_ai_config_settings_is_supabase_configured",
+      "community": 1,
+      "norm_label": ".is_supabase_configured()"
+    },
+    {
+      "label": ".is_stripe_configured()",
+      "file_type": "code",
+      "source_file": "config.py",
+      "source_location": "L100",
+      "id": "dispatch_ai_config_settings_is_stripe_configured",
+      "community": 1,
+      "norm_label": ".is_stripe_configured()"
+    },
+    {
+      "label": "get_settings()",
+      "file_type": "code",
+      "source_file": "config.py",
+      "source_location": "L105",
+      "id": "dispatch_ai_config_get_settings",
+      "community": 1,
+      "norm_label": "get_settings()"
+    },
+    {
+      "label": "get_business_config()",
+      "file_type": "code",
+      "source_file": "config.py",
+      "source_location": "L119",
+      "id": "dispatch_ai_config_get_business_config",
+      "community": 1,
+      "norm_label": "get_business_config()"
+    },
+    {
+      "label": "configure_logging()",
+      "file_type": "code",
+      "source_file": "config.py",
+      "source_location": "L189",
+      "id": "dispatch_ai_config_configure_logging",
+      "community": 1,
+      "norm_label": "configure_logging()"
+    },
+    {
+      "label": "config.py \u2014 Pydantic Settings and business config loader for DispatchAI  Usage:",
+      "file_type": "rationale",
+      "source_file": "config.py",
+      "source_location": "L1",
+      "id": "dispatch_ai_config_rationale_1",
+      "community": 1,
+      "norm_label": "config.py \u2014 pydantic settings and business config loader for dispatchai  usage:"
+    },
+    {
+      "label": "Application settings loaded from environment variables / .env file.      All fie",
+      "file_type": "rationale",
+      "source_file": "config.py",
+      "source_location": "L22",
+      "id": "dispatch_ai_config_rationale_22",
+      "community": 1,
+      "norm_label": "application settings loaded from environment variables / .env file.      all fie"
+    },
+    {
+      "label": "Return a cached Settings instance.      Using lru_cache ensures we only read the",
+      "file_type": "rationale",
+      "source_file": "config.py",
+      "source_location": "L106",
+      "id": "dispatch_ai_config_rationale_106",
+      "community": 1,
+      "norm_label": "return a cached settings instance.      using lru_cache ensures we only read the"
+    },
+    {
+      "label": "Load per-tenant business configuration from Supabase.      Returns a dict with k",
+      "file_type": "rationale",
+      "source_file": "config.py",
+      "source_location": "L120",
+      "id": "dispatch_ai_config_rationale_120",
+      "community": 1,
+      "norm_label": "load per-tenant business configuration from supabase.      returns a dict with k"
+    },
+    {
+      "label": "Configure Python logging based on settings.",
+      "file_type": "rationale",
+      "source_file": "config.py",
+      "source_location": "L190",
+      "id": "dispatch_ai_config_rationale_190",
+      "community": 1,
+      "norm_label": "configure python logging based on settings."
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "readme_md",
+      "community": 5,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "DispatchAI",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "dispatch_ai_readme_dispatchai",
+      "community": 5,
+      "norm_label": "dispatchai"
+    },
+    {
+      "label": "Features",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L9",
+      "id": "dispatch_ai_readme_features",
+      "community": 5,
+      "norm_label": "features"
+    },
+    {
+      "label": "Project Structure",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L21",
+      "id": "dispatch_ai_readme_project_structure",
+      "community": 5,
+      "norm_label": "project structure"
+    },
+    {
+      "label": "code:block1 (dispatch-ai/)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L23",
+      "id": "dispatch_ai_readme_codeblock_1",
+      "community": 5,
+      "norm_label": "code:block1 (dispatch-ai/)"
+    },
+    {
+      "label": "Setup",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L40",
+      "id": "dispatch_ai_readme_setup",
+      "community": 5,
+      "norm_label": "setup"
+    },
+    {
+      "label": "1. Clone & install",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L42",
+      "id": "dispatch_ai_readme_1_clone_install",
+      "community": 5,
+      "norm_label": "1. clone & install"
+    },
+    {
+      "label": "code:bash (git clone <repo>)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L44",
+      "id": "dispatch_ai_readme_codeblock_2",
+      "community": 5,
+      "norm_label": "code:bash (git clone <repo>)"
+    },
+    {
+      "label": "2. Configure environment",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L51",
+      "id": "dispatch_ai_readme_2_configure_environment",
+      "community": 5,
+      "norm_label": "2. configure environment"
+    },
+    {
+      "label": "code:bash (cp .env.example .env)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L53",
+      "id": "dispatch_ai_readme_codeblock_3",
+      "community": 5,
+      "norm_label": "code:bash (cp .env.example .env)"
+    },
+    {
+      "label": "3. Run locally",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L58",
+      "id": "dispatch_ai_readme_3_run_locally",
+      "community": 5,
+      "norm_label": "3. run locally"
+    },
+    {
+      "label": "code:bash (uvicorn main:app --reload --port 8000)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L60",
+      "id": "dispatch_ai_readme_codeblock_4",
+      "community": 5,
+      "norm_label": "code:bash (uvicorn main:app --reload --port 8000)"
+    },
+    {
+      "label": "code:bash (ngrok http 8000)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L65",
+      "id": "dispatch_ai_readme_codeblock_5",
+      "community": 5,
+      "norm_label": "code:bash (ngrok http 8000)"
+    },
+    {
+      "label": "Deployment (Railway)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L72",
+      "id": "dispatch_ai_readme_deployment_railway",
+      "community": 5,
+      "norm_label": "deployment (railway)"
+    },
+    {
+      "label": "code:bash (railway login)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L74",
+      "id": "dispatch_ai_readme_codeblock_6",
+      "community": 5,
+      "norm_label": "code:bash (railway login)"
+    },
+    {
+      "label": "Environment Variables",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L84",
+      "id": "dispatch_ai_readme_environment_variables",
+      "community": 5,
+      "norm_label": "environment variables"
+    },
+    {
+      "label": "CLAUDE.md",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1",
+      "id": "claude_md",
+      "community": 4,
+      "norm_label": "claude.md"
+    },
+    {
+      "label": "CLAUDE.md \u2014 DispatchAI Architecture Guide",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1",
+      "id": "dispatch_ai_claude_claude_md_dispatchai_architecture_guide",
+      "community": 4,
+      "norm_label": "claude.md \u2014 dispatchai architecture guide"
+    },
+    {
+      "label": "What is DispatchAI?",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L7",
+      "id": "dispatch_ai_claude_what_is_dispatchai",
+      "community": 4,
+      "norm_label": "what is dispatchai?"
+    },
+    {
+      "label": "Module Responsibilities",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L20",
+      "id": "dispatch_ai_claude_module_responsibilities",
+      "community": 4,
+      "norm_label": "module responsibilities"
+    },
+    {
+      "label": "`config.py`",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L22",
+      "id": "dispatch_ai_claude_config_py",
+      "community": 4,
+      "norm_label": "`config.py`"
+    },
+    {
+      "label": "`telnyx_client.py`",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L26",
+      "id": "dispatch_ai_claude_telnyx_client_py",
+      "community": 4,
+      "norm_label": "`telnyx_client.py`"
+    },
+    {
+      "label": "`webhooks.py`",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L32",
+      "id": "dispatch_ai_claude_webhooks_py",
+      "community": 4,
+      "norm_label": "`webhooks.py`"
+    },
+    {
+      "label": "`dispatch.py`",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L38",
+      "id": "dispatch_ai_claude_dispatch_py",
+      "community": 4,
+      "norm_label": "`dispatch.py`"
+    },
+    {
+      "label": "`main.py`",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L47",
+      "id": "dispatch_ai_claude_main_py",
+      "community": 4,
+      "norm_label": "`main.py`"
+    },
+    {
+      "label": "Webhook Event Flow",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L56",
+      "id": "dispatch_ai_claude_webhook_event_flow",
+      "community": 4,
+      "norm_label": "webhook event flow"
+    },
+    {
+      "label": "code:block1 (Caller dials business number)",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L58",
+      "id": "dispatch_ai_claude_codeblock_1",
+      "community": 4,
+      "norm_label": "code:block1 (caller dials business number)"
+    },
+    {
+      "label": "Data Model: JobData",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L82",
+      "id": "dispatch_ai_claude_data_model_jobdata",
+      "community": 4,
+      "norm_label": "data model: jobdata"
+    },
+    {
+      "label": "code:python (@dataclass)",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L84",
+      "id": "dispatch_ai_claude_codeblock_2",
+      "community": 4,
+      "norm_label": "code:python (@dataclass)"
+    },
+    {
+      "label": "Supabase Schema (calls table)",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L98",
+      "id": "dispatch_ai_claude_supabase_schema_calls_table",
+      "community": 4,
+      "norm_label": "supabase schema (calls table)"
+    },
+    {
+      "label": "code:sql (CREATE TABLE calls ()",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L100",
+      "id": "dispatch_ai_claude_codeblock_3",
+      "community": 4,
+      "norm_label": "code:sql (create table calls ()"
+    },
+    {
+      "label": "Key Conventions",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L118",
+      "id": "dispatch_ai_claude_key_conventions",
+      "community": 4,
+      "norm_label": "key conventions"
+    },
+    {
+      "label": "Running Tests",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L128",
+      "id": "dispatch_ai_claude_running_tests",
+      "community": 4,
+      "norm_label": "running tests"
+    },
+    {
+      "label": "code:bash (pytest tests/ -v)",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L130",
+      "id": "dispatch_ai_claude_codeblock_4",
+      "community": 4,
+      "norm_label": "code:bash (pytest tests/ -v)"
+    },
+    {
+      "label": "Deployment",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L136",
+      "id": "dispatch_ai_claude_deployment",
+      "community": 4,
+      "norm_label": "deployment"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "webhooks_py",
+      "target": "dispatch_ai_webhooks_verify_telnyx_signature",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L85",
+      "weight": 1.0,
+      "source": "webhooks_py",
+      "target": "dispatch_ai_webhooks_handle_webhook",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L146",
+      "weight": 1.0,
+      "source": "webhooks_py",
+      "target": "dispatch_ai_webhooks_handle_call_initiated",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L169",
+      "weight": 1.0,
+      "source": "webhooks_py",
+      "target": "dispatch_ai_webhooks_handle_call_answered",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L219",
+      "weight": 1.0,
+      "source": "webhooks_py",
+      "target": "dispatch_ai_webhooks_handle_gather_ended",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L281",
+      "weight": 1.0,
+      "source": "webhooks_py",
+      "target": "dispatch_ai_webhooks_handle_call_hangup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L303",
+      "weight": 1.0,
+      "source": "webhooks_py",
+      "target": "dispatch_ai_webhooks_handle_transcription",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L317",
+      "weight": 1.0,
+      "source": "webhooks_py",
+      "target": "dispatch_ai_webhooks_handle_recording_saved",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L335",
+      "weight": 1.0,
+      "source": "webhooks_py",
+      "target": "dispatch_ai_webhooks_handle_message_received",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L350",
+      "weight": 1.0,
+      "source": "webhooks_py",
+      "target": "dispatch_ai_webhooks_handle_message_finalized",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_rationale_1",
+      "target": "webhooks_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L299",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_rationale_299",
+      "target": "webhooks_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L313",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_rationale_313",
+      "target": "webhooks_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L314",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_rationale_314",
+      "target": "webhooks_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L332",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_rationale_332",
+      "target": "webhooks_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L346",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_rationale_346",
+      "target": "webhooks_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L347",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_rationale_347",
+      "target": "webhooks_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L104",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_handle_webhook",
+      "target": "dispatch_ai_webhooks_verify_telnyx_signature",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_rationale_47",
+      "target": "dispatch_ai_webhooks_verify_telnyx_signature",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "webhooks.py",
+      "source_location": "L53",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_verify_telnyx_signature",
+      "target": "dispatch_ai_config_get_settings"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L91",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_rationale_91",
+      "target": "dispatch_ai_webhooks_handle_webhook",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "webhooks.py",
+      "source_location": "L100",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_handle_webhook",
+      "target": "dispatch_ai_config_get_settings"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L147",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_rationale_147",
+      "target": "dispatch_ai_webhooks_handle_call_initiated",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "webhooks.py",
+      "source_location": "L161",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_handle_call_initiated",
+      "target": "dispatch_ai_telnyx_client_telnyxclient"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L170",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_rationale_170",
+      "target": "dispatch_ai_webhooks_handle_call_answered",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "webhooks.py",
+      "source_location": "L182",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_handle_call_answered",
+      "target": "dispatch_ai_config_get_settings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "webhooks.py",
+      "source_location": "L183",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_handle_call_answered",
+      "target": "dispatch_ai_telnyx_client_telnyxclient"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L220",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_rationale_220",
+      "target": "dispatch_ai_webhooks_handle_gather_ended",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "webhooks.py",
+      "source_location": "L236",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_handle_gather_ended",
+      "target": "dispatch_ai_dispatch_parse_job_data"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "webhooks.py",
+      "source_location": "L242",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_handle_gather_ended",
+      "target": "dispatch_ai_dispatch_triage_urgency"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "webhooks.py",
+      "source_location": "L246",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_handle_gather_ended",
+      "target": "dispatch_ai_config_get_settings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "webhooks.py",
+      "source_location": "L253",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_handle_gather_ended",
+      "target": "dispatch_ai_dispatch_notify_owner"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "webhooks.py",
+      "source_location": "L258",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_handle_gather_ended",
+      "target": "dispatch_ai_dispatch_send_tech_dispatch_sms"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "webhooks.py",
+      "source_location": "L263",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_handle_gather_ended",
+      "target": "dispatch_ai_dispatch_save_to_supabase"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "webhooks.py",
+      "source_location": "L266",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_handle_gather_ended",
+      "target": "dispatch_ai_telnyx_client_telnyxclient"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L282",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_rationale_282",
+      "target": "dispatch_ai_webhooks_handle_call_hangup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L304",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_rationale_304",
+      "target": "dispatch_ai_webhooks_handle_transcription",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L318",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_rationale_318",
+      "target": "dispatch_ai_webhooks_handle_recording_saved",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L336",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_rationale_336",
+      "target": "dispatch_ai_webhooks_handle_message_received",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "webhooks.py",
+      "source_location": "L351",
+      "weight": 1.0,
+      "source": "dispatch_ai_webhooks_rationale_351",
+      "target": "dispatch_ai_webhooks_handle_message_finalized",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "main_py",
+      "target": "dispatch_ai_main_lifespan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "main_py",
+      "target": "dispatch_ai_main_create_app",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L119",
+      "weight": 1.0,
+      "source": "main_py",
+      "target": "dispatch_ai_main_health_check",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L136",
+      "weight": 1.0,
+      "source": "main_py",
+      "target": "dispatch_ai_main_provisionnumberrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L142",
+      "weight": 1.0,
+      "source": "main_py",
+      "target": "dispatch_ai_main_provisionnumberresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L149",
+      "weight": 1.0,
+      "source": "main_py",
+      "target": "dispatch_ai_main_provision_number",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "dispatch_ai_main_rationale_1",
+      "target": "main_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "dispatch_ai_main_rationale_33",
+      "target": "dispatch_ai_main_lifespan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "main.py",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "dispatch_ai_main_lifespan",
+      "target": "dispatch_ai_config_get_settings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "main.py",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "dispatch_ai_main_lifespan",
+      "target": "dispatch_ai_config_configure_logging"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "main.py",
+      "source_location": "L76",
+      "weight": 1.0,
+      "source": "dispatch_ai_main_create_app",
+      "target": "dispatch_ai_config_get_settings"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L120",
+      "weight": 1.0,
+      "source": "dispatch_ai_main_rationale_120",
+      "target": "dispatch_ai_main_health_check",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "main.py",
+      "source_location": "L125",
+      "weight": 1.0,
+      "source": "dispatch_ai_main_health_check",
+      "target": "dispatch_ai_config_get_settings"
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L136",
+      "weight": 1.0,
+      "source": "dispatch_ai_main_provisionnumberrequest",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "main.py",
+      "source_location": "L20",
+      "weight": 0.8,
+      "source": "dispatch_ai_main_provisionnumberrequest",
+      "target": "dispatch_ai_config_settings",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "main.py",
+      "source_location": "L21",
+      "weight": 0.8,
+      "source": "dispatch_ai_main_provisionnumberrequest",
+      "target": "dispatch_ai_telnyx_client_telnyxclient",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L142",
+      "weight": 1.0,
+      "source": "dispatch_ai_main_provisionnumberresponse",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L190",
+      "weight": 1.0,
+      "source": "dispatch_ai_main_provision_number",
+      "target": "dispatch_ai_main_provisionnumberresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "main.py",
+      "source_location": "L20",
+      "weight": 0.8,
+      "source": "dispatch_ai_main_provisionnumberresponse",
+      "target": "dispatch_ai_config_settings",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "main.py",
+      "source_location": "L21",
+      "weight": 0.8,
+      "source": "dispatch_ai_main_provisionnumberresponse",
+      "target": "dispatch_ai_telnyx_client_telnyxclient",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L150",
+      "weight": 1.0,
+      "source": "dispatch_ai_main_rationale_150",
+      "target": "dispatch_ai_main_provision_number",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "main.py",
+      "source_location": "L158",
+      "weight": 1.0,
+      "source": "dispatch_ai_main_provision_number",
+      "target": "dispatch_ai_config_get_settings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "main.py",
+      "source_location": "L168",
+      "weight": 1.0,
+      "source": "dispatch_ai_main_provision_number",
+      "target": "dispatch_ai_telnyx_client_telnyxclient"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "telnyx_client_py",
+      "target": "dispatch_ai_telnyx_client_telnyxclient",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_rationale_1",
+      "target": "telnyx_client_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_get_headers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_post",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_get",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L90",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_answer_call",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L104",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_start_ai_assistant",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L125",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_gather_using_ai",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L152",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_start_transcription",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L172",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_start_streaming",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L194",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_stop_streaming",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L204",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_hang_up",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L214",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_speak",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L237",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_gather_using_speak",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L261",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_start_recording",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L284",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_send_sms",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L312",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_search_available_numbers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L334",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_provision_number",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_rationale_22",
+      "target": "dispatch_ai_telnyx_client_telnyxclient",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "dispatch.py",
+      "source_location": "L376",
+      "weight": 0.8,
+      "source": "dispatch_ai_dispatch_jobdata",
+      "target": "dispatch_ai_telnyx_client_telnyxclient",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "dispatch.py",
+      "source_location": "L191",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_notify_owner",
+      "target": "dispatch_ai_telnyx_client_telnyxclient"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "dispatch.py",
+      "source_location": "L220",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_send_tech_dispatch_sms",
+      "target": "dispatch_ai_telnyx_client_telnyxclient"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "dispatch.py",
+      "source_location": "L379",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_after_hours_handler",
+      "target": "dispatch_ai_telnyx_client_telnyxclient"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "telnyx_client.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient_init",
+      "target": "dispatch_ai_config_get_settings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient_post",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_get_headers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L72",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient_get",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_get_headers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L102",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient_answer_call",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_post",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L123",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient_start_ai_assistant",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_post",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L150",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient_gather_using_ai",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_post",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L170",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient_start_transcription",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_post",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L192",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient_start_streaming",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_post",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L202",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient_stop_streaming",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_post",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L212",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient_hang_up",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_post",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L235",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient_speak",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_post",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L259",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient_gather_using_speak",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_post",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L278",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient_start_recording",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_post",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L306",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient_send_sms",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_post",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L371",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient_provision_number",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_post",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_rationale_44",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_post",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L332",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient_search_available_numbers",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_get",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_rationale_66",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_get",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L91",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_rationale_91",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_answer_call",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L110",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_rationale_110",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_start_ai_assistant",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L133",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_rationale_133",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_gather_using_ai",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L158",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_rationale_158",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_start_transcription",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L179",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_rationale_179",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_start_streaming",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L195",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_rationale_195",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_stop_streaming",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L205",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_rationale_205",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_hang_up",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L221",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_rationale_221",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_speak",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L245",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_rationale_245",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_gather_using_speak",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L267",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_rationale_267",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_start_recording",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L291",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_rationale_291",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_send_sms",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L350",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_telnyxclient_provision_number",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_search_available_numbers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L318",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_rationale_318",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_search_available_numbers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "telnyx_client.py",
+      "source_location": "L340",
+      "weight": 1.0,
+      "source": "dispatch_ai_telnyx_client_rationale_340",
+      "target": "dispatch_ai_telnyx_client_telnyxclient_provision_number",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "dispatch_py",
+      "target": "dispatch_ai_dispatch_jobdata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "dispatch_py",
+      "target": "dispatch_ai_dispatch_parse_job_data",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L138",
+      "weight": 1.0,
+      "source": "dispatch_py",
+      "target": "dispatch_ai_dispatch_triage_urgency",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L180",
+      "weight": 1.0,
+      "source": "dispatch_py",
+      "target": "dispatch_ai_dispatch_notify_owner",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L210",
+      "weight": 1.0,
+      "source": "dispatch_py",
+      "target": "dispatch_ai_dispatch_send_tech_dispatch_sms",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L249",
+      "weight": 1.0,
+      "source": "dispatch_py",
+      "target": "dispatch_ai_dispatch_create_job_ticket",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L309",
+      "weight": 1.0,
+      "source": "dispatch_py",
+      "target": "dispatch_ai_dispatch_save_to_supabase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L363",
+      "weight": 1.0,
+      "source": "dispatch_py",
+      "target": "dispatch_ai_dispatch_after_hours_handler",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_rationale_1",
+      "target": "dispatch_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L269",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_rationale_269",
+      "target": "dispatch_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L275",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_rationale_275",
+      "target": "dispatch_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L281",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_rationale_281",
+      "target": "dispatch_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_jobdata",
+      "target": "dispatch_ai_dispatch_jobdata_short_summary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_jobdata",
+      "target": "dispatch_ai_dispatch_jobdata_full_summary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L120",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_parse_job_data",
+      "target": "dispatch_ai_dispatch_jobdata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_rationale_24",
+      "target": "dispatch_ai_dispatch_jobdata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L130",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_parse_job_data",
+      "target": "dispatch_ai_dispatch_jobdata_short_summary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_rationale_35",
+      "target": "dispatch_ai_dispatch_jobdata_short_summary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L196",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_notify_owner",
+      "target": "dispatch_ai_dispatch_jobdata_full_summary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L404",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_after_hours_handler",
+      "target": "dispatch_ai_dispatch_jobdata_full_summary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_rationale_42",
+      "target": "dispatch_ai_dispatch_jobdata_full_summary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_rationale_83",
+      "target": "dispatch_ai_dispatch_parse_job_data",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L139",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_rationale_139",
+      "target": "dispatch_ai_dispatch_triage_urgency",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L185",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_rationale_185",
+      "target": "dispatch_ai_dispatch_notify_owner",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "dispatch.py",
+      "source_location": "L190",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_notify_owner",
+      "target": "dispatch_ai_config_get_settings"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L214",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_rationale_214",
+      "target": "dispatch_ai_dispatch_send_tech_dispatch_sms",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "dispatch.py",
+      "source_location": "L219",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_send_tech_dispatch_sms",
+      "target": "dispatch_ai_config_get_settings"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L253",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_rationale_253",
+      "target": "dispatch_ai_dispatch_create_job_ticket",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L314",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_rationale_314",
+      "target": "dispatch_ai_dispatch_save_to_supabase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "dispatch.py",
+      "source_location": "L323",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_save_to_supabase",
+      "target": "dispatch_ai_config_get_settings"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "dispatch.py",
+      "source_location": "L367",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_rationale_367",
+      "target": "dispatch_ai_dispatch_after_hours_handler",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "dispatch.py",
+      "source_location": "L378",
+      "weight": 1.0,
+      "source": "dispatch_ai_dispatch_after_hours_handler",
+      "target": "dispatch_ai_config_get_settings"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "config.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "config_py",
+      "target": "dispatch_ai_config_settings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "config.py",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "config_py",
+      "target": "dispatch_ai_config_validate_log_level",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "config.py",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "config_py",
+      "target": "dispatch_ai_config_validate_environment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "config.py",
+      "source_location": "L105",
+      "weight": 1.0,
+      "source": "config_py",
+      "target": "dispatch_ai_config_get_settings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "config.py",
+      "source_location": "L119",
+      "weight": 1.0,
+      "source": "config_py",
+      "target": "dispatch_ai_config_get_business_config",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "config.py",
+      "source_location": "L189",
+      "weight": 1.0,
+      "source": "config_py",
+      "target": "dispatch_ai_config_configure_logging",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "config.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "dispatch_ai_config_rationale_1",
+      "target": "config_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "config.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "dispatch_ai_config_settings",
+      "target": "basesettings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "config.py",
+      "source_location": "L91",
+      "weight": 1.0,
+      "source": "dispatch_ai_config_settings",
+      "target": "dispatch_ai_config_settings_is_production",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "config.py",
+      "source_location": "L94",
+      "weight": 1.0,
+      "source": "dispatch_ai_config_settings",
+      "target": "dispatch_ai_config_settings_is_telnyx_configured",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "config.py",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "dispatch_ai_config_settings",
+      "target": "dispatch_ai_config_settings_is_supabase_configured",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "config.py",
+      "source_location": "L100",
+      "weight": 1.0,
+      "source": "dispatch_ai_config_settings",
+      "target": "dispatch_ai_config_settings_is_stripe_configured",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "config.py",
+      "source_location": "L112",
+      "weight": 1.0,
+      "source": "dispatch_ai_config_get_settings",
+      "target": "dispatch_ai_config_settings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "config.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "dispatch_ai_config_rationale_22",
+      "target": "dispatch_ai_config_settings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "config.py",
+      "source_location": "L157",
+      "weight": 1.0,
+      "source": "dispatch_ai_config_get_business_config",
+      "target": "dispatch_ai_config_settings_is_supabase_configured",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "config.py",
+      "source_location": "L134",
+      "weight": 1.0,
+      "source": "dispatch_ai_config_get_business_config",
+      "target": "dispatch_ai_config_get_settings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "config.py",
+      "source_location": "L106",
+      "weight": 1.0,
+      "source": "dispatch_ai_config_rationale_106",
+      "target": "dispatch_ai_config_get_settings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "config.py",
+      "source_location": "L120",
+      "weight": 1.0,
+      "source": "dispatch_ai_config_rationale_120",
+      "target": "dispatch_ai_config_get_business_config",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "config.py",
+      "source_location": "L190",
+      "weight": 1.0,
+      "source": "dispatch_ai_config_rationale_190",
+      "target": "dispatch_ai_config_configure_logging",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "readme_md",
+      "target": "dispatch_ai_readme_dispatchai",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "dispatch_ai_readme_dispatchai",
+      "target": "dispatch_ai_readme_features",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "dispatch_ai_readme_dispatchai",
+      "target": "dispatch_ai_readme_project_structure",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "dispatch_ai_readme_dispatchai",
+      "target": "dispatch_ai_readme_setup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L72",
+      "weight": 1.0,
+      "source": "dispatch_ai_readme_dispatchai",
+      "target": "dispatch_ai_readme_deployment_railway",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "dispatch_ai_readme_dispatchai",
+      "target": "dispatch_ai_readme_environment_variables",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "dispatch_ai_readme_project_structure",
+      "target": "dispatch_ai_readme_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "dispatch_ai_readme_setup",
+      "target": "dispatch_ai_readme_1_clone_install",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "dispatch_ai_readme_setup",
+      "target": "dispatch_ai_readme_2_configure_environment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "dispatch_ai_readme_setup",
+      "target": "dispatch_ai_readme_3_run_locally",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "dispatch_ai_readme_1_clone_install",
+      "target": "dispatch_ai_readme_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L53",
+      "weight": 1.0,
+      "source": "dispatch_ai_readme_2_configure_environment",
+      "target": "dispatch_ai_readme_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "dispatch_ai_readme_3_run_locally",
+      "target": "dispatch_ai_readme_codeblock_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "dispatch_ai_readme_3_run_locally",
+      "target": "dispatch_ai_readme_codeblock_5",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L74",
+      "weight": 1.0,
+      "source": "dispatch_ai_readme_deployment_railway",
+      "target": "dispatch_ai_readme_codeblock_6",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "claude_md",
+      "target": "dispatch_ai_claude_claude_md_dispatchai_architecture_guide",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "dispatch_ai_claude_claude_md_dispatchai_architecture_guide",
+      "target": "dispatch_ai_claude_what_is_dispatchai",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "dispatch_ai_claude_claude_md_dispatchai_architecture_guide",
+      "target": "dispatch_ai_claude_module_responsibilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "dispatch_ai_claude_claude_md_dispatchai_architecture_guide",
+      "target": "dispatch_ai_claude_webhook_event_flow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "dispatch_ai_claude_claude_md_dispatchai_architecture_guide",
+      "target": "dispatch_ai_claude_data_model_jobdata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L98",
+      "weight": 1.0,
+      "source": "dispatch_ai_claude_claude_md_dispatchai_architecture_guide",
+      "target": "dispatch_ai_claude_supabase_schema_calls_table",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L118",
+      "weight": 1.0,
+      "source": "dispatch_ai_claude_claude_md_dispatchai_architecture_guide",
+      "target": "dispatch_ai_claude_key_conventions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L128",
+      "weight": 1.0,
+      "source": "dispatch_ai_claude_claude_md_dispatchai_architecture_guide",
+      "target": "dispatch_ai_claude_running_tests",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L136",
+      "weight": 1.0,
+      "source": "dispatch_ai_claude_claude_md_dispatchai_architecture_guide",
+      "target": "dispatch_ai_claude_deployment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "dispatch_ai_claude_module_responsibilities",
+      "target": "dispatch_ai_claude_config_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "dispatch_ai_claude_module_responsibilities",
+      "target": "dispatch_ai_claude_telnyx_client_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "dispatch_ai_claude_module_responsibilities",
+      "target": "dispatch_ai_claude_webhooks_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "dispatch_ai_claude_module_responsibilities",
+      "target": "dispatch_ai_claude_dispatch_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "dispatch_ai_claude_module_responsibilities",
+      "target": "dispatch_ai_claude_main_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "dispatch_ai_claude_webhook_event_flow",
+      "target": "dispatch_ai_claude_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "dispatch_ai_claude_data_model_jobdata",
+      "target": "dispatch_ai_claude_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L100",
+      "weight": 1.0,
+      "source": "dispatch_ai_claude_supabase_schema_calls_table",
+      "target": "dispatch_ai_claude_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L130",
+      "weight": 1.0,
+      "source": "dispatch_ai_claude_running_tests",
+      "target": "dispatch_ai_claude_codeblock_4",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}
